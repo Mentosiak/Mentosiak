@@ -1,6 +1,6 @@
 # Welcome To My Profile! 👋
 
- - 🎒 - Currently working in Python, C#!
+ - 🎒 - Currently working in Python, C# and learning Golang!
  - 🏫 - Software Development Graduate
  - 🚀 - Open For Collaboration
  - 📧 - Languages : Polish , English
